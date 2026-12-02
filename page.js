@@ -1,4 +1,6 @@
 const get = id => document.getElementById(id);
+const assetVersion = new URL(import.meta.url).search;
+const asset = path => path + assetVersion;
 
 const video = get("gallery-video");
 const poster = get("gallery-poster");
@@ -26,7 +28,7 @@ function element(tag, className, text) {
 function image(source, alt = "") {
   const node = element("img");
   node.alt = alt;
-  node.src = source;
+  node.src = asset(source);
   node.decoding = "async";
   return node;
 }
@@ -83,9 +85,9 @@ function chooseScene(scene) {
   for (const button of get("scene-picker").children) {
     button.setAttribute("aria-pressed", String(button.dataset.scene === scene.id));
   }
-  poster.src = scene.poster;
+  poster.src = asset(scene.poster);
   poster.alt = "CoReSplat reconstruction · " + scene.title;
-  video.src = scene.video;
+  video.src = asset(scene.video);
   video.load();
   syncPlayback();
 }
@@ -132,7 +134,7 @@ function setupGallery(scenes) {
     video.classList.remove("playing");
     showStatus();
     pathToggle.textContent = useOrbit ? "Camera path 2 of 2" : "Camera path 1 of 2";
-    video.src = useOrbit ? activeScene.orbit : activeScene.video;
+    video.src = asset(useOrbit ? activeScene.orbit : activeScene.video);
     video.load();
     syncPlayback();
   });
@@ -147,7 +149,9 @@ function setupGallery(scenes) {
     showStatus("Downloading Gaussian scene…");
     frame = document.createElement("iframe");
     frame.title = "Gaussian viewer · " + activeScene.title;
-    frame.src = "viewer.html?scene=" + encodeURIComponent(activeScene.id);
+    const viewerUrl = new URL(asset("viewer.html"), location.href);
+    viewerUrl.searchParams.set("scene", activeScene.id);
+    frame.src = viewerUrl;
     viewer.classList.add("loading");
     viewer.hidden = false;
     viewer.replaceChildren(frame);
@@ -232,7 +236,8 @@ function buildComparison(id, group) {
   }
   for (const row of group.rows) {
     const scene = element("div", "scene-label");
-    scene.append(element("strong", "", row.label), element("span", "", row.views + " input views · target frame " + row.frame));
+    const view = row.view_group === "input" ? "input" : "held-out";
+    scene.append(element("strong", "", row.label), element("span", "", row.views + " input views · " + view + " frame " + row.frame));
     const ours = row.predictions[oursIndex];
     const panels = [
       buildSplit(row, ours, row.gt, "GT"),
@@ -258,7 +263,7 @@ get("copy-citation").addEventListener("click", async event => {
 });
 
 try {
-  const response = await fetch("page-data.json");
+  const response = await fetch(asset("page-data.json"));
   if (!response.ok) throw new Error("Page manifest unavailable");
   const data = await response.json();
   buildComparison("query-grid", data.comparisons.query_based);

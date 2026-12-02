@@ -1,9 +1,11 @@
+const assetVersion = new URL(import.meta.url).search;
+
 function report(type, progress) {
   window.parent.postMessage({type, progress}, location.origin);
 }
 
 async function loadGaussianFile(source, size, signal) {
-  const response = await fetch(source, {signal});
+  const response = await fetch(source + assetVersion, {signal});
   if (!response.ok) throw new Error("Gaussian file request failed");
   const reader = response.body.getReader();
   const bytes = new Uint8Array(size);
@@ -28,7 +30,7 @@ window.addEventListener("pagehide", () => download.abort(), {once: true});
 try {
   const [THREE, {OrbitControls}, {SparkRenderer, SplatMesh}, response] = await Promise.all([
     import("three"), import("./vendor/OrbitControls.js"), import("./vendor/spark.module.min.js"),
-    fetch("page-data.json", {signal: download.signal}),
+    fetch("page-data.json" + assetVersion, {signal: download.signal}),
   ]);
   if (!response.ok) throw new Error("Scene manifest unavailable");
   const sceneId = new URLSearchParams(location.search).get("scene");

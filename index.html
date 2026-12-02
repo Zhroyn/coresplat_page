@@ -9,8 +9,8 @@
   <meta property="og:description" content="Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting">
   <title>CoReSplat | Coverage-Aware Scaffold Refinement</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css?v=scene-gallery">
-  <script src="page.js?v=scene-gallery" type="module"></script>
+  <link rel="stylesheet" href="style.css?v=paper-update">
+  <script src="page.js?v=paper-update" type="module"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -21,16 +21,16 @@
       <p class="authors">Haoren Zheng, Ruisi Zhao, Zechuan Zhang, Zongxin Yang<sup>†</sup>, Yi Yang</p>
       <p class="affiliation">ReLER, CCAI, Zhejiang University <span class="author-note"><sup>†</sup> Corresponding author</span></p>
       <div class="hero-actions">
-        <a class="button primary" href="media/coresplat-paper.pdf">Paper</a>
+        <a class="button primary" href="media/coresplat-paper.pdf?v=paper-update">Paper</a>
         <a class="button primary" href="#gallery">Gallery</a>
         <a class="button primary" href="#comparisons">Comparisons</a>
       </div>
     </section>
 
     <figure class="container teaser">
-      <a href="media/teaser.webp" aria-label="View teaser at full size"><img src="media/teaser.webp"
+      <a href="media/teaser.webp?v=paper-update" aria-label="View teaser at full size"><img src="media/teaser.webp?v=paper-update"
         alt="CoReSplat reconstructs a Gaussian scene from four input images, with a scaffold overview and close-up comparisons to QuerySplat."></a>
-      <figcaption>Four input views yield a Gaussian reconstruction with a fixed query budget.</figcaption>
+      <figcaption>Four-view method comparison above. CoReSplat reconstructions from 2, 4, and 12 input views below.</figcaption>
     </figure>
 
     <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
@@ -52,7 +52,7 @@
             </div>
           </div>
           <div class="gallery-stage" id="gallery-stage">
-            <img id="gallery-poster" src="media/gallery/temple/poster.webp" alt="CoReSplat reconstruction of a temple">
+            <img id="gallery-poster" src="media/gallery/temple/poster.webp?v=paper-update" alt="CoReSplat reconstruction of a temple">
             <video id="gallery-video" muted playsinline loop preload="none" aria-label="Rendered camera trajectory"></video>
             <div id="viewer" aria-label="Interactive Gaussian scene" hidden></div>
             <div class="stage-actions">
@@ -73,7 +73,7 @@
       <section id="abstract" aria-labelledby="abstract-heading" class="prose-block">
         <h2 id="abstract-heading">Abstract</h2>
         <p>Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating queries to cover image observations and aggregating evidence across views. <strong>CoReSplat</strong> constructs a depth-derived scaffold with Angular Coverage Sampling and refines it with Scene–Ray Geometric Attention. Query-predicted 3D offsets are scaled by local scaffold spacing. The refined positions then guide appearance retrieval.</p>
-        <p>On DL3DV-Benchmark, CoReSplat achieves the lowest LPIPS among evaluated methods in both pose-free and pose-conditioned settings with 2, 4, and 12 input views. With ground-truth cameras, it improves PSNR by <strong>1.10–1.63 dB</strong> over the strongest baseline across these view counts.</p>
+        <p>On DL3DV-Benchmark, CoReSplat achieves the lowest LPIPS among evaluated methods in both pose-free and pose-conditioned settings with 2, 4, and 12 input views. With ground-truth cameras, it leads in PSNR, SSIM, and LPIPS at every input-view count and improves PSNR by <strong>1.19–1.72 dB</strong> over the strongest baseline.</p>
       </section>
 
       <section id="method" aria-labelledby="method-heading">
@@ -98,7 +98,7 @@
       <div class="container">
         <div class="section-heading">
           <h2 id="comparison-heading">Qualitative Comparisons</h2>
-          <p>Drag a divider to compare CoReSplat (Ours) on the left with GT or the named method on the right. Dividers move together within each row.</p>
+          <p>The top and bottom crops match the red and blue boxes in the paper. Drag a divider to compare CoReSplat (Ours) on the left with GT or the named method on the right. Dividers move together within each row.</p>
         </div>
         <section class="comparison-group" id="query-based" aria-labelledby="query-heading">
           <h3 id="query-heading">Query-based methods</h3>
@@ -122,10 +122,8 @@
       <div class="citation-box">
         <button class="button secondary" id="copy-citation" type="button">Copy BibTeX</button>
         <pre><code id="bibtex">@misc{zheng2026coresplat,
-  title  = {{CoReSplat}: Coverage-Aware Scaffold Refinement for
-            Feed-Forward 3D Gaussian Splatting},
-  author = {Zheng, Haoren and Zhao, Ruisi and Zhang, Zechuan and
-            Yang, Zongxin and Yang, Yi},
+  title  = {{CoReSplat}: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting},
+  author = {Zheng, Haoren and Zhao, Ruisi and Zhang, Zechuan and Yang, Zongxin and Yang, Yi},
   year   = {2026}
 }</code></pre>
         <p class="sr-only" id="copy-status" role="status"></p>
