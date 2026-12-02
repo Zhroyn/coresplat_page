@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CoReSplat improves query-based feed-forward 3D Gaussian Splatting through coverage-aware scaffolds and scene–ray attention.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CoReSplat">
+  <meta property="og:description" content="Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting">
+  <title>CoReSplat | Coverage-Aware Scaffold Refinement</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=scene-gallery">
+  <script src="page.js?v=scene-gallery" type="module"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <main id="main">
+    <section class="hero container" id="top">
+      <h1>CoReSplat: Coverage-Aware Scaffold Refinement <br class="title-break">for Feed‑Forward 3D Gaussian Splatting</h1>
+      <p class="authors">Haoren Zheng, Ruisi Zhao, Zechuan Zhang, Zongxin Yang<sup>†</sup>, Yi Yang</p>
+      <p class="affiliation">ReLER, CCAI, Zhejiang University <span class="author-note"><sup>†</sup> Corresponding author</span></p>
+      <div class="hero-actions">
+        <a class="button primary" href="media/coresplat-paper.pdf">Paper</a>
+        <a class="button primary" href="#gallery">Gallery</a>
+        <a class="button primary" href="#comparisons">Comparisons</a>
+      </div>
+    </section>
+
+    <figure class="container teaser">
+      <a href="media/teaser.webp" aria-label="View teaser at full size"><img src="media/teaser.webp"
+        alt="CoReSplat reconstructs a Gaussian scene from four input images, with a scaffold overview and close-up comparisons to QuerySplat."></a>
+      <figcaption>Four input views yield a Gaussian reconstruction with a fixed query budget.</figcaption>
+    </figure>
+
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="gallery-heading">Scene Gallery</h2>
+          <p>Switch between two camera paths or explore the same reconstruction in 3D.</p>
+        </div>
+        <div class="gallery-content">
+          <div class="gallery-caption">
+            <h3 id="gallery-title">Temple statues</h3>
+            <p id="gallery-protocol">DL3DV-Benchmark · 2 input views · GT cameras</p>
+          </div>
+          <div class="gallery-inputs">
+            <h4>Input images</h4>
+            <div class="input-grid" id="input-images">
+              <img src="media/gallery/temple/input_000152.webp" alt="Input frame 152">
+              <img src="media/gallery/temple/input_000209.webp" alt="Input frame 209">
+            </div>
+          </div>
+          <div class="gallery-stage" id="gallery-stage">
+            <img id="gallery-poster" src="media/gallery/temple/poster.webp" alt="CoReSplat reconstruction of a temple">
+            <video id="gallery-video" muted playsinline loop preload="none" aria-label="Rendered camera trajectory"></video>
+            <div id="viewer" aria-label="Interactive Gaussian scene" hidden></div>
+            <div class="stage-actions">
+              <button class="button primary explore-button" id="explore" type="button" hidden>Explore in 3D <span aria-hidden="true">↗</span></button>
+              <button class="button secondary" id="back-to-preview" type="button" hidden>Back to preview</button>
+              <button class="button secondary" id="toggle-path" type="button" hidden>Camera path 1 of 2</button>
+              <button class="button secondary" id="toggle-playback" type="button" hidden>Play preview</button>
+            </div>
+            <p id="gallery-status" class="stage-status" role="status" hidden></p>
+          </div>
+          <p class="viewer-help" id="viewer-help" hidden>Drag to orbit · Scroll or pinch to zoom · Right-drag or two-finger drag to pan.</p>
+          <div class="scene-picker" id="scene-picker" role="group" aria-label="Choose a scene"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container paper-content">
+      <section id="abstract" aria-labelledby="abstract-heading" class="prose-block">
+        <h2 id="abstract-heading">Abstract</h2>
+        <p>Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating queries to cover image observations and aggregating evidence across views. <strong>CoReSplat</strong> constructs a depth-derived scaffold with Angular Coverage Sampling and refines it with Scene–Ray Geometric Attention. Query-predicted 3D offsets are scaled by local scaffold spacing. The refined positions then guide appearance retrieval.</p>
+        <p>On DL3DV-Benchmark, CoReSplat achieves the lowest LPIPS among evaluated methods in both pose-free and pose-conditioned settings with 2, 4, and 12 input views. With ground-truth cameras, it improves PSNR by <strong>1.10–1.63 dB</strong> over the strongest baseline across these view counts.</p>
+      </section>
+
+      <section id="method" aria-labelledby="method-heading">
+        <div class="section-heading"><h2 id="method-heading">Method Overview</h2></div>
+        <figure class="method-figure">
+          <a href="media/pipeline.webp" aria-label="View pipeline at full size"><img src="media/pipeline.webp" loading="lazy" alt="The CoReSplat pipeline from multi-view inputs to Gaussian reconstruction through coverage sampling and scaffold refinement."></a>
+        </figure>
+        <dl class="method-notes">
+          <div>
+            <dt>Angular Coverage Sampling</dt>
+            <dd>Samples a depth-derived scaffold by prioritizing uncovered angular regions in the input views.</dd>
+          </div>
+          <div>
+            <dt>Scene–Ray Geometric Attention</dt>
+            <dd>Encodes relative 3D layout in self-attention and camera-local query-to-image directions in cross-attention. Refined centers guide the appearance decoder.</dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+
+    <section class="comparison-section" id="comparisons" aria-labelledby="comparison-heading">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="comparison-heading">Qualitative Comparisons</h2>
+          <p>Drag a divider to compare CoReSplat (Ours) on the left with GT or the named method on the right. Dividers move together within each row.</p>
+        </div>
+        <section class="comparison-group" id="query-based" aria-labelledby="query-heading">
+          <h3 id="query-heading">Query-based methods</h3>
+          <div class="comparison-scroll" tabindex="0" role="region" aria-label="Query-based comparisons. Scroll horizontally to see all methods.">
+            <div id="query-grid"></div>
+          </div>
+        </section>
+        <section class="comparison-group" id="pixel-aligned" aria-labelledby="pixel-heading">
+          <h3 id="pixel-heading">Pixel-aligned methods</h3>
+          <div class="comparison-scroll" tabindex="0" role="region" aria-label="Pixel-aligned comparisons. Scroll horizontally to see all methods.">
+            <div id="pixel-grid"></div>
+          </div>
+        </section>
+        <p id="data-error" role="alert" hidden>Scene or comparison data could not be loaded. Serve this folder over HTTP and reload the page.</p>
+        <noscript><p>Enable JavaScript to switch scenes and compare the renderings.</p></noscript>
+      </div>
+    </section>
+
+    <section class="container citation" id="citation" aria-labelledby="citation-heading">
+      <div class="section-heading"><h2 id="citation-heading">Citation</h2></div>
+      <div class="citation-box">
+        <button class="button secondary" id="copy-citation" type="button">Copy BibTeX</button>
+        <pre><code id="bibtex">@misc{zheng2026coresplat,
+  title  = {{CoReSplat}: Coverage-Aware Scaffold Refinement for
+            Feed-Forward 3D Gaussian Splatting},
+  author = {Zheng, Haoren and Zhao, Ruisi and Zhang, Zechuan and
+            Yang, Zongxin and Yang, Yi},
+  year   = {2026}
+}</code></pre>
+        <p class="sr-only" id="copy-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>

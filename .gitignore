@@ -1,0 +1,4 @@
+__pycache__/
+/gallery-selection.json
+/prepare_media.py
+/media/gallery/*/trajectories.npz

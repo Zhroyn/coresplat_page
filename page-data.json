@@ -1,0 +1,888 @@
+{
+  "gallery": [
+    {
+      "id": "temple",
+      "title": "Temple statues",
+      "scene": "1de58be515696102c364b767f296600ffff853d4145a60dd30ece9d935317654",
+      "inputs": [
+        {
+          "frame": 152,
+          "src": "media/gallery/temple/input_000152.webp"
+        },
+        {
+          "frame": 209,
+          "src": "media/gallery/temple/input_000209.webp"
+        }
+      ],
+      "poster": "media/gallery/temple/poster.webp",
+      "video": "media/gallery/temple/preview.mp4",
+      "orbit": "media/gallery/temple/orbit.mp4",
+      "ply": "media/gallery/temple/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          0.2253163903951645,
+          -0.012167868961114436,
+          0.010111499112099409
+        ],
+        "up": [
+          0.09888244345015566,
+          -0.9949676153907256,
+          0.016177351483490247
+        ],
+        "target": [
+          -0.25873587995415254,
+          -0.04519102981581236,
+          0.9377847129127826
+        ],
+        "fov": 46.286786362150806
+      },
+      "trajectory_frames": [
+        201,
+        105
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "glass-conservatory",
+      "title": "Glass conservatory",
+      "scene": "946f49be73928469000baa5ca04d2573137c5ee6a66362bcf8d130354dca8924",
+      "inputs": [
+        {
+          "frame": 172,
+          "src": "media/gallery/glass-conservatory/input_000172.webp"
+        },
+        {
+          "frame": 207,
+          "src": "media/gallery/glass-conservatory/input_000207.webp"
+        },
+        {
+          "frame": 217,
+          "src": "media/gallery/glass-conservatory/input_000217.webp"
+        },
+        {
+          "frame": 224,
+          "src": "media/gallery/glass-conservatory/input_000224.webp"
+        }
+      ],
+      "poster": "media/gallery/glass-conservatory/poster.webp",
+      "video": "media/gallery/glass-conservatory/preview.mp4",
+      "orbit": "media/gallery/glass-conservatory/orbit.mp4",
+      "ply": "media/gallery/glass-conservatory/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          -0.46958842873573303,
+          0.06451217085123062,
+          0.3751348480582237
+        ],
+        "up": [
+          -0.21702730093179712,
+          -0.9721158098778664,
+          -0.08882568792730872
+        ],
+        "target": [
+          0.2543992663686724,
+          -0.16761498006587133,
+          1.14663889751923
+        ],
+        "fov": 45.551577964202465
+      },
+      "trajectory_frames": [
+        163,
+        226
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "topiary",
+      "title": "Garden topiary",
+      "scene": "ff592398657b3dfe94153332861985194a3e3c9d199c4a3a27a0ce4038e81ade",
+      "inputs": [
+        {
+          "frame": 38,
+          "src": "media/gallery/topiary/input_000038.webp"
+        },
+        {
+          "frame": 42,
+          "src": "media/gallery/topiary/input_000042.webp"
+        },
+        {
+          "frame": 48,
+          "src": "media/gallery/topiary/input_000048.webp"
+        },
+        {
+          "frame": 65,
+          "src": "media/gallery/topiary/input_000065.webp"
+        }
+      ],
+      "poster": "media/gallery/topiary/poster.webp",
+      "video": "media/gallery/topiary/preview.mp4",
+      "orbit": "media/gallery/topiary/orbit.mp4",
+      "ply": "media/gallery/topiary/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          0.002183474600315094,
+          0.021966750733554363,
+          0.33546969294548035
+        ],
+        "up": [
+          -0.13890290860511745,
+          -0.9596986212736249,
+          0.2443041921591647
+        ],
+        "target": [
+          -0.015550253026576349,
+          -0.06402337977544394,
+          -0.012407579602675856
+        ],
+        "fov": 46.30339710149082
+      },
+      "trajectory_frames": [
+        39,
+        67
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "glass-canopy",
+      "title": "Glass canopy",
+      "scene": "54bf355ca7e08ed1bc86f5772e564ac0f92981ca25dab24d86b694e915fc4c43",
+      "inputs": [
+        {
+          "frame": 54,
+          "src": "media/gallery/glass-canopy/input_000054.webp"
+        },
+        {
+          "frame": 60,
+          "src": "media/gallery/glass-canopy/input_000060.webp"
+        },
+        {
+          "frame": 62,
+          "src": "media/gallery/glass-canopy/input_000062.webp"
+        },
+        {
+          "frame": 68,
+          "src": "media/gallery/glass-canopy/input_000068.webp"
+        },
+        {
+          "frame": 69,
+          "src": "media/gallery/glass-canopy/input_000069.webp"
+        },
+        {
+          "frame": 80,
+          "src": "media/gallery/glass-canopy/input_000080.webp"
+        },
+        {
+          "frame": 83,
+          "src": "media/gallery/glass-canopy/input_000083.webp"
+        },
+        {
+          "frame": 88,
+          "src": "media/gallery/glass-canopy/input_000088.webp"
+        },
+        {
+          "frame": 92,
+          "src": "media/gallery/glass-canopy/input_000092.webp"
+        },
+        {
+          "frame": 93,
+          "src": "media/gallery/glass-canopy/input_000093.webp"
+        },
+        {
+          "frame": 104,
+          "src": "media/gallery/glass-canopy/input_000104.webp"
+        },
+        {
+          "frame": 111,
+          "src": "media/gallery/glass-canopy/input_000111.webp"
+        }
+      ],
+      "poster": "media/gallery/glass-canopy/poster.webp",
+      "video": "media/gallery/glass-canopy/preview.mp4",
+      "orbit": "media/gallery/glass-canopy/orbit.mp4",
+      "ply": "media/gallery/glass-canopy/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          0.4203048348426819,
+          0.06487596197985113,
+          0.2831156961619854
+        ],
+        "up": [
+          0.17902343517123379,
+          -0.9224664237729416,
+          0.3420618462662143
+        ],
+        "target": [
+          -0.9595507409116926,
+          -0.5593986848925812,
+          -0.678248218961337
+        ],
+        "fov": 44.62310444401449
+      },
+      "trajectory_frames": [
+        65,
+        90
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "toy-train",
+      "title": "Toy train ride",
+      "scene": "0a1b7c20a92c43c6b8954b1ac909fb2f0fa8b2997b80604bc8bbec80a1cb2da3",
+      "inputs": [
+        {
+          "frame": 136,
+          "src": "media/gallery/toy-train/input_000136.webp"
+        },
+        {
+          "frame": 174,
+          "src": "media/gallery/toy-train/input_000174.webp"
+        }
+      ],
+      "poster": "media/gallery/toy-train/poster.webp",
+      "video": "media/gallery/toy-train/preview.mp4",
+      "orbit": "media/gallery/toy-train/orbit.mp4",
+      "ply": "media/gallery/toy-train/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          0.028374075889587402,
+          -0.25179842859506607,
+          0.5075187236070633
+        ],
+        "up": [
+          0.17557693521782516,
+          -0.7010947736294278,
+          -0.6911142150245626
+        ],
+        "target": [
+          0.2188478941117709,
+          0.11220881176920744,
+          0.18664446039704752
+        ],
+        "fov": 46.01784447456376
+      },
+      "trajectory_frames": [
+        142,
+        165
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "display-case",
+      "title": "Museum display case",
+      "scene": "e5684b3292bfd77db297839fc37ee4cce7fd59775af1a6a4827e3b4f59c036d3",
+      "inputs": [
+        {
+          "frame": 127,
+          "src": "media/gallery/display-case/input_000127.webp"
+        },
+        {
+          "frame": 138,
+          "src": "media/gallery/display-case/input_000138.webp"
+        }
+      ],
+      "poster": "media/gallery/display-case/poster.webp",
+      "video": "media/gallery/display-case/preview.mp4",
+      "orbit": "media/gallery/display-case/orbit.mp4",
+      "ply": "media/gallery/display-case/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          -0.454421728849411,
+          0.1045285053551197,
+          -0.38221773505210876
+        ],
+        "up": [
+          0.3621786688612901,
+          -0.9319784876710887,
+          0.015579163654523276
+        ],
+        "target": [
+          -0.1583017413378201,
+          0.22823081824374924,
+          0.13382739840129987
+        ],
+        "fov": 31.71098029096045
+      },
+      "trajectory_frames": [
+        135,
+        139
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "appliance-display",
+      "title": "Coffee machine display",
+      "scene": "669c36225b273e22ce08364f166dce910b708d7abd89e58463a15d2790b534d5",
+      "inputs": [
+        {
+          "frame": 45,
+          "src": "media/gallery/appliance-display/input_000045.webp"
+        },
+        {
+          "frame": 64,
+          "src": "media/gallery/appliance-display/input_000064.webp"
+        },
+        {
+          "frame": 73,
+          "src": "media/gallery/appliance-display/input_000073.webp"
+        },
+        {
+          "frame": 77,
+          "src": "media/gallery/appliance-display/input_000077.webp"
+        }
+      ],
+      "poster": "media/gallery/appliance-display/poster.webp",
+      "video": "media/gallery/appliance-display/preview.mp4",
+      "orbit": "media/gallery/appliance-display/orbit.mp4",
+      "ply": "media/gallery/appliance-display/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          -0.11785948276519775,
+          0.029969215393066406,
+          -0.339398518204689
+        ],
+        "up": [
+          0.3980556512540504,
+          -0.9141075157203762,
+          -0.07719551935336534
+        ],
+        "target": [
+          0.13813740844902828,
+          0.11280415483947928,
+          -0.00024711721160236566
+        ],
+        "fov": 46.22690276009882
+      },
+      "trajectory_frames": [
+        40,
+        78
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "brick-entrance",
+      "title": "Brick entrance",
+      "scene": "286239bd0d4436b747987c40f8cbfc0675bb69435d4ab19a3f73b9d816d0c09a",
+      "inputs": [
+        {
+          "frame": 355,
+          "src": "media/gallery/brick-entrance/input_000355.webp"
+        },
+        {
+          "frame": 360,
+          "src": "media/gallery/brick-entrance/input_000360.webp"
+        },
+        {
+          "frame": 363,
+          "src": "media/gallery/brick-entrance/input_000363.webp"
+        },
+        {
+          "frame": 373,
+          "src": "media/gallery/brick-entrance/input_000373.webp"
+        }
+      ],
+      "poster": "media/gallery/brick-entrance/poster.webp",
+      "video": "media/gallery/brick-entrance/preview.mp4",
+      "orbit": "media/gallery/brick-entrance/orbit.mp4",
+      "ply": "media/gallery/brick-entrance/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          -0.05483574792742729,
+          -0.2273586466908455,
+          -0.6344444453716278
+        ],
+        "up": [
+          -0.012310667422221032,
+          -0.9994533261690147,
+          0.03068381132311908
+        ],
+        "target": [
+          0.0478372694134095,
+          -0.19667428822477795,
+          0.40622019578829627
+        ],
+        "fov": 41.58149164967243
+      },
+      "trajectory_frames": [
+        367,
+        372
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "colored-books",
+      "title": "Color-sorted books",
+      "scene": "b92b499c9bf92327d5f3a44c9db49bde3400dcb1cfec48d6488831e2b304d0bb",
+      "inputs": [
+        {
+          "frame": 232,
+          "src": "media/gallery/colored-books/input_000232.webp"
+        },
+        {
+          "frame": 260,
+          "src": "media/gallery/colored-books/input_000260.webp"
+        }
+      ],
+      "poster": "media/gallery/colored-books/poster.webp",
+      "video": "media/gallery/colored-books/preview.mp4",
+      "orbit": "media/gallery/colored-books/orbit.mp4",
+      "ply": "media/gallery/colored-books/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          -0.2812882009893656,
+          0.12332237814553082,
+          0.3551439754664898
+        ],
+        "up": [
+          -0.07203076113229515,
+          -0.980867492684945,
+          -0.18086052981413978
+        ],
+        "target": [
+          0.3798624672129348,
+          0.011830263373765193,
+          0.6964887966943667
+        ],
+        "fov": 45.2189234603744
+      },
+      "trajectory_frames": [
+        222,
+        264
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "roof-terrace",
+      "title": "Rooftop terrace",
+      "scene": "fb2c0499c225d6124938cadcf0dc48cbb490551b8a69c98386491c1366163632",
+      "inputs": [
+        {
+          "frame": 257,
+          "src": "media/gallery/roof-terrace/input_000257.webp"
+        },
+        {
+          "frame": 259,
+          "src": "media/gallery/roof-terrace/input_000259.webp"
+        },
+        {
+          "frame": 260,
+          "src": "media/gallery/roof-terrace/input_000260.webp"
+        },
+        {
+          "frame": 265,
+          "src": "media/gallery/roof-terrace/input_000265.webp"
+        },
+        {
+          "frame": 273,
+          "src": "media/gallery/roof-terrace/input_000273.webp"
+        },
+        {
+          "frame": 275,
+          "src": "media/gallery/roof-terrace/input_000275.webp"
+        },
+        {
+          "frame": 277,
+          "src": "media/gallery/roof-terrace/input_000277.webp"
+        },
+        {
+          "frame": 280,
+          "src": "media/gallery/roof-terrace/input_000280.webp"
+        },
+        {
+          "frame": 288,
+          "src": "media/gallery/roof-terrace/input_000288.webp"
+        },
+        {
+          "frame": 292,
+          "src": "media/gallery/roof-terrace/input_000292.webp"
+        },
+        {
+          "frame": 295,
+          "src": "media/gallery/roof-terrace/input_000295.webp"
+        },
+        {
+          "frame": 307,
+          "src": "media/gallery/roof-terrace/input_000307.webp"
+        }
+      ],
+      "poster": "media/gallery/roof-terrace/poster.webp",
+      "video": "media/gallery/roof-terrace/preview.mp4",
+      "orbit": "media/gallery/roof-terrace/orbit.mp4",
+      "ply": "media/gallery/roof-terrace/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          0.30011722445487976,
+          -0.031956639140844345,
+          -0.2276664711534977
+        ],
+        "up": [
+          0.017589354178887233,
+          -0.9996346245068691,
+          -0.020523939840601087
+        ],
+        "target": [
+          0.3626726353352828,
+          -0.04822773498932416,
+          0.6184410599277783
+        ],
+        "fov": 45.87497736220904
+      },
+      "trajectory_frames": [
+        283,
+        300
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "restaurant",
+      "title": "Restaurant seating",
+      "scene": "07d9f9724ca854fae07cb4c57d7ea22bf667d5decd4058f547728922f909956b",
+      "inputs": [
+        {
+          "frame": 102,
+          "src": "media/gallery/restaurant/input_000102.webp"
+        },
+        {
+          "frame": 104,
+          "src": "media/gallery/restaurant/input_000104.webp"
+        },
+        {
+          "frame": 105,
+          "src": "media/gallery/restaurant/input_000105.webp"
+        },
+        {
+          "frame": 107,
+          "src": "media/gallery/restaurant/input_000107.webp"
+        },
+        {
+          "frame": 109,
+          "src": "media/gallery/restaurant/input_000109.webp"
+        },
+        {
+          "frame": 116,
+          "src": "media/gallery/restaurant/input_000116.webp"
+        },
+        {
+          "frame": 128,
+          "src": "media/gallery/restaurant/input_000128.webp"
+        },
+        {
+          "frame": 139,
+          "src": "media/gallery/restaurant/input_000139.webp"
+        },
+        {
+          "frame": 145,
+          "src": "media/gallery/restaurant/input_000145.webp"
+        },
+        {
+          "frame": 146,
+          "src": "media/gallery/restaurant/input_000146.webp"
+        },
+        {
+          "frame": 155,
+          "src": "media/gallery/restaurant/input_000155.webp"
+        },
+        {
+          "frame": 161,
+          "src": "media/gallery/restaurant/input_000161.webp"
+        }
+      ],
+      "poster": "media/gallery/restaurant/poster.webp",
+      "video": "media/gallery/restaurant/preview.mp4",
+      "orbit": "media/gallery/restaurant/orbit.mp4",
+      "ply": "media/gallery/restaurant/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          0.5451105982065201,
+          0.025985851883888245,
+          0.3108653500676155
+        ],
+        "up": [
+          -0.14107279930020006,
+          -0.985983641792883,
+          -0.08907706446919725
+        ],
+        "target": [
+          -0.2362025551214284,
+          0.08925970888252889,
+          0.8478727829156031
+        ],
+        "fov": 46.71993358121078
+      },
+      "trajectory_frames": [
+        112,
+        140
+      ],
+      "trajectory_group": "target"
+    },
+    {
+      "id": "library",
+      "title": "Library shelves",
+      "scene": "df29c225863d0173e060b1f3fde4e6eb5a57a4e4edabd397026ba1a028aeb39e",
+      "inputs": [
+        {
+          "frame": 181,
+          "src": "media/gallery/library/input_000181.webp"
+        },
+        {
+          "frame": 184,
+          "src": "media/gallery/library/input_000184.webp"
+        },
+        {
+          "frame": 196,
+          "src": "media/gallery/library/input_000196.webp"
+        },
+        {
+          "frame": 204,
+          "src": "media/gallery/library/input_000204.webp"
+        },
+        {
+          "frame": 211,
+          "src": "media/gallery/library/input_000211.webp"
+        },
+        {
+          "frame": 219,
+          "src": "media/gallery/library/input_000219.webp"
+        },
+        {
+          "frame": 222,
+          "src": "media/gallery/library/input_000222.webp"
+        },
+        {
+          "frame": 231,
+          "src": "media/gallery/library/input_000231.webp"
+        },
+        {
+          "frame": 233,
+          "src": "media/gallery/library/input_000233.webp"
+        },
+        {
+          "frame": 234,
+          "src": "media/gallery/library/input_000234.webp"
+        },
+        {
+          "frame": 237,
+          "src": "media/gallery/library/input_000237.webp"
+        },
+        {
+          "frame": 238,
+          "src": "media/gallery/library/input_000238.webp"
+        }
+      ],
+      "poster": "media/gallery/library/poster.webp",
+      "video": "media/gallery/library/preview.mp4",
+      "orbit": "media/gallery/library/orbit.mp4",
+      "ply": "media/gallery/library/scene.ply",
+      "bytes": 29360490,
+      "camera": {
+        "eye": [
+          0.05713904649019241,
+          0.06573125161230564,
+          -0.14187310077250004
+        ],
+        "up": [
+          -0.026922327101574835,
+          -0.9993883657853267,
+          -0.022317765039756004
+        ],
+        "target": [
+          -0.21796978636169012,
+          0.05257488377198735,
+          0.7791371753712578
+        ],
+        "fov": 48.38841015237142
+      },
+      "trajectory_frames": [
+        221,
+        256
+      ],
+      "trajectory_group": "target"
+    }
+  ],
+  "comparisons": {
+    "query_based": {
+      "methods": [
+        {
+          "label": "CoReSplat",
+          "ours": true,
+          "camera": "GT cameras"
+        },
+        {
+          "label": "QuerySplat",
+          "ours": false,
+          "camera": "Pose-free"
+        },
+        {
+          "label": "TokenGS",
+          "ours": false,
+          "camera": "GT cameras"
+        },
+        {
+          "label": "LocusGS",
+          "ours": false,
+          "camera": "GT cameras"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ornate ceiling",
+          "scene": "1da888bdedfc9629c0fa9f82cf3f5d96f8103baee0ff64d9311aea1224a9f2ae",
+          "views": 2,
+          "frame": 173,
+          "crop": [
+            232,
+            16,
+            472,
+            176
+          ],
+          "gt": "media/query_based/1-gt.webp",
+          "predictions": [
+            "media/query_based/1-pred-1.webp",
+            "media/query_based/1-pred-2.webp",
+            "media/query_based/1-pred-3.webp",
+            "media/query_based/1-pred-4.webp"
+          ]
+        },
+        {
+          "label": "Lion relief",
+          "scene": "b4f53094fd31dcc2de1c1d1fdfeffac5259e9bdf39d77b552ff948e4bdf1fd8e",
+          "views": 4,
+          "frame": 227,
+          "crop": [
+            184,
+            184,
+            424,
+            344
+          ],
+          "gt": "media/query_based/2-gt.webp",
+          "predictions": [
+            "media/query_based/2-pred-1.webp",
+            "media/query_based/2-pred-2.webp",
+            "media/query_based/2-pred-3.webp",
+            "media/query_based/2-pred-4.webp"
+          ]
+        },
+        {
+          "label": "Display samples",
+          "scene": "35872363e17af5d173b6a0b09fcf5de94627ad5dc5f8a9ad4c579f3e70b4797a",
+          "views": 12,
+          "frame": 295,
+          "crop": [
+            136,
+            256,
+            376,
+            416
+          ],
+          "gt": "media/query_based/3-gt.webp",
+          "predictions": [
+            "media/query_based/3-pred-1.webp",
+            "media/query_based/3-pred-2.webp",
+            "media/query_based/3-pred-3.webp",
+            "media/query_based/3-pred-4.webp"
+          ]
+        }
+      ]
+    },
+    "pixel_aligned": {
+      "methods": [
+        {
+          "label": "CoReSplat",
+          "ours": true,
+          "camera": "GT cameras"
+        },
+        {
+          "label": "DepthSplat",
+          "ours": false,
+          "camera": "GT cameras"
+        },
+        {
+          "label": "WorldMirror 2.0",
+          "ours": false,
+          "camera": "GT cameras"
+        },
+        {
+          "label": "InfiniSplat v2",
+          "ours": false,
+          "camera": "GT cameras"
+        },
+        {
+          "label": "AnySplat",
+          "ours": false,
+          "camera": "Pose-free"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Roof and sculpture",
+          "scene": "5a27c00f525f5484b7aa0d0107051253bf7bb395bde0b3a4486ff8c52fb4965e",
+          "views": 2,
+          "frame": 153,
+          "crop": [
+            232,
+            16,
+            472,
+            176
+          ],
+          "gt": "media/pixel_aligned/1-gt.webp",
+          "predictions": [
+            "media/pixel_aligned/1-pred-1.webp",
+            "media/pixel_aligned/1-pred-2.webp",
+            "media/pixel_aligned/1-pred-3.webp",
+            "media/pixel_aligned/1-pred-4.webp",
+            "media/pixel_aligned/1-pred-5.webp"
+          ]
+        },
+        {
+          "label": "Railing and curtains",
+          "scene": "ceb252f5d4419510655cf9ed7afbf3e8e688825f798d80414c7715dc8ace153a",
+          "views": 4,
+          "frame": 80,
+          "crop": [
+            160,
+            40,
+            400,
+            200
+          ],
+          "gt": "media/pixel_aligned/2-gt.webp",
+          "predictions": [
+            "media/pixel_aligned/2-pred-1.webp",
+            "media/pixel_aligned/2-pred-2.webp",
+            "media/pixel_aligned/2-pred-3.webp",
+            "media/pixel_aligned/2-pred-4.webp",
+            "media/pixel_aligned/2-pred-5.webp"
+          ]
+        },
+        {
+          "label": "Green chairs",
+          "scene": "71b2dc8a2aa553da09b8b94b9f0d5e8abcca307def74d26301616ee238464d46",
+          "views": 12,
+          "frame": 224,
+          "crop": [
+            16,
+            328,
+            256,
+            488
+          ],
+          "gt": "media/pixel_aligned/3-gt.webp",
+          "predictions": [
+            "media/pixel_aligned/3-pred-1.webp",
+            "media/pixel_aligned/3-pred-2.webp",
+            "media/pixel_aligned/3-pred-3.webp",
+            "media/pixel_aligned/3-pred-4.webp",
+            "media/pixel_aligned/3-pred-5.webp"
+          ]
+        }
+      ]
+    }
+  }
+}
